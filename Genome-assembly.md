@@ -10,4 +10,5 @@ Here there is a detailed explanation of the code:
 * As its name suggests, ```genomeSize``` is a parameter containing the approximated value of the genome size. Since we are working with _Leptospirillum ferriphilum_<sup>T</sup>, the genome size is above 2.4 Mbp, so a value of 2.5 Mbp (```2.5m```) was used [Reference 1, to be added]. The resulting genome size value for _Leptospirillum ferriphilum_<sup>T</sup> in Christel et al. (2017) would perhaps be more precise; however, since they used the >2.4 Mbp as a reference, it was also used in this case with the aim of getting a more similar result.
 
 **Result**
+
 As it was previously stated, Canu performed read preprocessing on input data. During read trimming, more than 95% of the reads were excluded; however, those reads covered only around 1.5% of the total length, so it did not raise concerns regarding the final quality of the alignment. Of the remaining reads, around 90% were trimmed.
