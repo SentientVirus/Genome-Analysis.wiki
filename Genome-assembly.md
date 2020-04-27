@@ -14,3 +14,5 @@ Here there is a detailed explanation of the code:
 As it was previously stated, Canu performed read preprocessing on input data. During read trimming, more than 95% of the reads were excluded; however, those reads covered only around 1.5% of the total length, so it did not raise concerns regarding the final quality of the alignment. Of the remaining reads, around 90% were trimmed, probably because they had adapter sequences attached from previous experimental steps.
 
 The final output of the assembly step consisted of 7 contigs, the longest of which had a length of 2567031bp. This represents around 96% of the total assembled length and it is close to the value obtained for the longest contig in Christel et al. (2017), which was 2569357bp long. However, the output contig obtained after the Canu assembly is slightly shorter. If, according to Christel et al.(2017), we consider that _Leptospirillum ferriphilum_<sup>T</sup> genome is 2569357bp long, the longest contig contains 99.9% of the total length.
+
+# Quality assessment
