@@ -21,7 +21,7 @@ After assembling the genome, some quality control is necessary to make sure that
     quast.py -o QUAST_evaluation -R 3_Christel_2017/reference/OBMB01.fasta --gene-finding -t 2 assembly/DNA_raw_assembly.contigs.fasta
 
 * ```-o``` indicates the output directory. In this case, it is called ```QUAST_evaluation```.
-* ```-R``` specifies the reference to which our output genome is compared. In this case, it was a reference _Leptospirillum ferriphilum_<sup>T</sup> genome.
+* ```-R``` specifies the reference to which our output genome is compared. In this case, it was the _Leptospirillum ferriphilum_<sup>T</sup> genome obtained by Christel et al. (2017).
 * ```--gene-finding``` takes into account that the output genome is not annotated, so that QUAST computes the number of genes.
 * ```-t``` sets the number of threads to be used. Two threads were used to run this quality assessment.
 * Lastly, the path to the output genome from the assembly step is specified.
