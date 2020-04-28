@@ -16,3 +16,11 @@ As it was previously stated, Canu performed read preprocessing on input data. Du
 The final output of the assembly step consisted of 7 contigs, the longest of which had a length of 2567031bp. This represents around 96% of the total assembled length and it is close to the value obtained for the longest contig in Christel et al. (2017), which was 2569357bp long. However, the output contig obtained after the Canu assembly is slightly shorter. If, according to Christel et al.(2017), we consider that _Leptospirillum ferriphilum_<sup>T</sup> genome is 2569357bp long, the longest contig contains 99.9% of the total length.
 
 # Quality assessment
+After assembling the genome, some quality control is necessary to make sure that results reflect reality and are accurate enough to draw biological conclusions. In this case, Quast was run on the output of the assembly for quality control. The code was as it follows:
+
+    quast.py -o QUAST_evaluation -R 3_Christel_2017/reference/OBMB01.fasta --gene-finding -t 2 assembly/DNA_raw_assembly.contigs.fasta
+
+* ```-o``` indicates the output directory. In this case, it is called ```QUAST_evaluation```.
+* ```-R``` specifies the reference to which our output genome is compared. In this case, it was a reference _Leptospirillum ferriphilum_<sup>T</sup> genome.
+* ```--gene-finding``` takes into account that the output genome is not annotated, so that QUAST computes the number of genes.
+* ```-t``` sets the number of threads to be used. Two threads were used to run this quality assessment.
