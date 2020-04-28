@@ -25,3 +25,7 @@ After assembling the genome, some quality control is necessary to make sure that
 * ```--gene-finding``` takes into account that the output genome is not annotated, so that QUAST computes the number of genes.
 * ```-t``` sets the number of threads to be used. Two threads were used to run this quality assessment.
 * Lastly, the path to the output genome from the assembly step is specified.
+
+Only two out of the seven contigs aligned to the reference genome; however, these two were labeled as missassembled, probably because the alignment to the reference genome was not perfect. The remaining five contigs did not align to the reference, probably because they are shorter, less reliable sequences than the longest contig, so it is unlikely that these contigs contained relevant information and they can be excluded from later analyses.
+
+Regarding the rest of the quality metrics, the results are rather good. For instance, the unaligned length is only of 66928bp, even though all contigs were labeled either as missassembled or unaligned. This supports what was previously stated, the first contig covers most of the genome length and little information is lost by excluding the 5 unaligned ones. Furthermore, the two contigs labeled as missassembled seem to have aligned well to the reference, with a mismatch ratio of 0.08 per 100kbp. The GC content is also quite similar in the output genome and the reference, and there seem to be few and very short indels (155 indels with a length of 157bp).
