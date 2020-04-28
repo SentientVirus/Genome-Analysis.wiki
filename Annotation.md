@@ -2,4 +2,10 @@ Once that the genome assembly step has been completed, it is important to do fun
 
     prokka assembly/DNA_raw_assembly.contigs.fasta --outdir prokka --prefix DNA_annotated --force --addgenes --genus Leptospirillum --species ferriphilum --strain DSM_14647 --gram negative --usegenus --proteins Leptospirillum
 
-
+* First, the path to the input file, which is the assembly from the previous step, is specified.
+* ```--outdir``` sets the name of the output directory; in this case, it is named ```prokka```.
+* ```--prefix``` indicates the prefix for the output files containing the annotation that will be saved in the output directory.
+* ```--force``` makes the code overwrite the output directory if it already exists.
+* ```--addgenes``` adds gene features for each CDS in the sequence.
+* ```--genus```, ```--species``` and ```--strain``` specify that the genome is from _Leptospirillum ferriphilum_<sup>T</sup>.
+* ```--gram``` lets the user specify whether the bacterium is Gram positive or negative; in this case, it is Gram negative.
