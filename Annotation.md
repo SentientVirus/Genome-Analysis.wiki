@@ -12,4 +12,4 @@ Once that the genome assembly step has been completed, it is important to do fun
 * ```--usegenus``` allows the use of genus-specific BLAST databases.
 * ```--proteins``` sets the FASTA file to be used as first priority. Here, proteins from _Leptospirillum_ are used.
 
-Based on the longest contig, Prokka found a total of 2545 CDS and 2600 genes, which is similar to the estimation made by Quast during quality assessment, which calculated 2612 genes. Prokka also identified 111 signal peptides, 48 tRNA genes and 6 rRNA genes. These numbers are relatively close to the ones obtained by Christel et al.(2017), where the total number of genes was 2541, 2486 of which are protein coding.
+Based on the longest contig, Prokka found a total of 2545 CDS and 2600 genes, which is similar to the estimation made by Quast during quality assessment, which calculated 2612 genes. Prokka also identified 111 signal peptides, 48 tRNA genes and 6 rRNA genes. These numbers are relatively close to the ones obtained by Christel et al. (2017), where the total number of genes was 2541, 2486 of which are protein coding.
