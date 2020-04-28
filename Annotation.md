@@ -9,3 +9,5 @@ Once that the genome assembly step has been completed, it is important to do fun
 * ```--addgenes``` adds gene features for each CDS in the sequence.
 * ```--genus```, ```--species``` and ```--strain``` specify that the genome is from _Leptospirillum ferriphilum_<sup>T</sup>.
 * ```--gram``` lets the user specify whether the bacterium is Gram positive or negative; in this case, it is Gram negative.
+* ```--usegenus``` allows the use of genus-specific BLAST databases.
+* ```--proteins``` sets the FASTA file to be used as first priority. Here, proteins from _Leptospirillum_ are used.
