@@ -11,3 +11,5 @@ Once that the genome assembly step has been completed, it is important to do fun
 * ```--gram``` lets the user specify whether the bacterium is Gram positive or negative; in this case, it is Gram negative.
 * ```--usegenus``` allows the use of genus-specific BLAST databases.
 * ```--proteins``` sets the FASTA file to be used as first priority. Here, proteins from _Leptospirillum_ are used.
+
+Prokka found a total of 2606 CDS and 2662 genes, which is similar to the estimation made by Quast during quality assessment, which calculated 2612 genes.
