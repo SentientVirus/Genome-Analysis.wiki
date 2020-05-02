@@ -7,3 +7,4 @@ Reads were first preprocessed with Trimmomatic because, unlike Canu, the BWA ali
 This code does the following:
 * Remove adapters: ```ILLUMINACLIP:TruSeq3-PE.fa:2:30:10```
 * Remove leading and trailing low-quality bases: ```LEADING:3```, ```TRAILING:3```
+* Drop reads shorter than 36bp: ```MINLEN:36```
