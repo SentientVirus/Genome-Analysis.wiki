@@ -8,4 +8,5 @@ This code does the following:
 * Remove adapters: ```ILLUMINACLIP:TruSeq3-PE.fa:2:30:10```
 * Remove leading and trailing low-quality bases: ```LEADING:3```, ```TRAILING:3```
 * Drop reads shorter than 36bp: ```MINLEN:36```
+
 It takes as an input the forward (```ERR2036629_1.fastq.gz```) and reverse (```ERR2036629_2.fastq.gz```) strand reads and it generates as an output paired (```P1```, ```P2```) and unpaired (```S1```, ```S2```) trimmed reads.
