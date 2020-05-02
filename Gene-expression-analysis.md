@@ -1,0 +1,3 @@
+The aim of this analysis is to compare the levels of gene expression between _Leptospirillum ferriphilum_<sup>T</sup> growing in two different types of cultures: a continuous culture in a Fe<sup>2+</sup>-containing medium and a chalcopyrite-containing bioleaching culture. This question is relevant considering _Leptospirillum ferriphilum_<sup>T</sup>'s potential for biomining. The functional annotation performed in previous steps was required for  
+# Trimming
+Reads were first preprocessed with Trimmomatic because, unlike Canu, the BWA aligner does not perform read preprocessing. The aim of this step was to remove adapters and low quality bases for subsequent analysis. 
