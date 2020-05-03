@@ -20,7 +20,7 @@ Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome 
 
     bwa index assembly/DNA_raw_assembly.contigs.fasta
 
-Once the index has been created, the following command is run for every sample (ERR2036629-ERR2036633, since the rest are duplicates).
+Once the index has been created, the following command is run for every sample (ERR2036629-ERR2036633). The rest of the samples were discarded, since they are exact duplicates of the samples that have been included in the analysis and, consequently, they do not provide any additional information.
 
     bwa mem -t 4 assembly/DNA_raw_assembly.contigs.fasta trimmomatic/ERR2036629_P1.trim.fastq.gz trimmomatic/ERR2036629_P2.trim.fastq.gz | samtools sort > ERR2036629.bam
 
@@ -33,5 +33,7 @@ Since paired-end data is being used, sorting is needed for the next step, so ```
 
 
 # Count
+
+HTSeq takes the output of the previous step as an input and calculates the number of transcripts per CDS 
 https://htseq.readthedocs.io/en/release_0.11.1/count.html
 # DeSeq2
