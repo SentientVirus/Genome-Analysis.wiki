@@ -15,4 +15,4 @@ It takes as an input the forward (```ERR2036629_1.fastq.gz```) and reverse (```E
 [Run this analysis]
 
 # Alignment
-Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome obtained after running Prokka. 
+Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome obtained after running Prokka. https://htseq.readthedocs.io/en/release_0.11.1/count.html
