@@ -10,3 +10,9 @@ This code does the following:
 * Drop reads shorter than 36bp: ```MINLEN:36```
 
 It takes as an input the forward (```ERR2036629_1.fastq.gz```) and reverse (```ERR2036629_2.fastq.gz```) strand reads and it generates as an output paired (```P1```, ```P2```) and unpaired (```S1```, ```S2```) trimmed reads. These resulting reads were the ones used in subsequent analyses.
+
+# Quality control
+[Run this analysis]
+
+# Alignment
+Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome obtained after running Prokka. 
