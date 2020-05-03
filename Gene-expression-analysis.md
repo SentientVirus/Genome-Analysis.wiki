@@ -34,6 +34,8 @@ Since paired-end data is being used, sorting is needed for the next step, so ```
 
 # Count
 
-HTSeq takes the output of the previous step as an input and calculates the number of transcripts per CDS 
+HTSeq takes the output of the previous step as an input and calculates the number of transcripts per CDS.
 https://htseq.readthedocs.io/en/release_0.11.1/count.html
+
+    htseq-count -f bam -r pos -s no -t CDS -i ID - prokka/lept.gff > ERR2036629.txt
 # DeSeq2
