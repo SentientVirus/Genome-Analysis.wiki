@@ -17,6 +17,7 @@ It takes as an input the forward (```ERR2036629_1.fastq.gz```) and reverse (```E
 
 # Alignment
 Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome obtained after running Prokka.
+    bwa mem -t 4 assembly/DNA_raw_assembly.contigs.fasta trimmomatic/ERR2036629_P1.trim.fastq.gz trimmomatic/ERR2036629_P2.trim.fastq.gz > ERR2036629.bam
 
 # Count
 https://htseq.readthedocs.io/en/release_0.11.1/count.html
