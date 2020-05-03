@@ -22,12 +22,15 @@ Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome 
 
 Once the index has been created, the following command is run for every sample (ERR2036629-ERR2036633, since the rest are duplicates).
 
-    bwa mem -t 4 assembly/DNA_raw_assembly.contigs.fasta trimmomatic/ERR2036629_P1.trim.fastq.gz trimmomatic/ERR2036629_P2.trim.fastq.gz > ERR2036629.bam
+    bwa mem -t 4 assembly/DNA_raw_assembly.contigs.fasta trimmomatic/ERR2036629_P1.trim.fastq.gz trimmomatic/ERR2036629_P2.trim.fastq.gz | samtools sort > ERR2036629.bam
 
 * ```mem``` is the BWA algorithm used (BWA-MEM), which is designed for sequences ranging from 70bp-1Mbp. It is also the faster and more accurate out of the three different BWA algorithms.
 * ```-t``` sets the number of nodes (four in this case).
 * After that, BWA takes trimmed paired-end reads for the forward (```P1```) and reverse (```P2```) strand.
 * BWA outputs a BAM file containing the alignment.
+
+Since paired-end data is being used, sorting is needed for the next step, so ```samtools sort``` is used.
+
 
 # Count
 https://htseq.readthedocs.io/en/release_0.11.1/count.html
