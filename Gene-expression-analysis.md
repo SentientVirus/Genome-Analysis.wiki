@@ -20,6 +20,10 @@ Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome 
 
     bwa mem -t 4 assembly/DNA_raw_assembly.contigs.fasta trimmomatic/ERR2036629_P1.trim.fastq.gz trimmomatic/ERR2036629_P2.trim.fastq.gz > ERR2036629.bam
 
+* ```-t``` sets the number of nodes (four in this case).
+* After that, BWA takes trimmed paired-end reads for the forward (```P1```) and reverse (```P2```) strand.
+* BWA outputs a BAM file containing the alignment.
+
 # Count
 https://htseq.readthedocs.io/en/release_0.11.1/count.html
 # DeSeq2
