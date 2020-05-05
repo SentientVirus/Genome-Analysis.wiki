@@ -48,7 +48,7 @@ This is the code for the count, which takes the BAM output from the BWA alignmen
 * ```-t``` is the feature type in the annotation file.
 * ```-i``` sets the id attribute in the annotation file.
 
-The output text files were then loaded to Excel and saved in a single CSV file to be analysed in R.
+Output text files were then loaded to Excel and saved in a single CSV file to be analysed in R.
 
 # DeSeq2
 
