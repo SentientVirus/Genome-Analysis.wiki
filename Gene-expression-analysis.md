@@ -87,7 +87,7 @@ Then, by using data from both input files, a DESeq dataset (dds) was created usi
 
 Differential expression results can be obtained from this by using ```results(dds)```. The output shows the number and percentage of genes that are more expressed (up) or less expressed (down) in mineral culture samples compared to the continuous culture ones.
 
-    out of 2491 with nonzero total read count
+    out of 2491 with nonzero total read count \
 adjusted p-value < 0.1
 LFC > 0 (up)       : 359, 14%
 LFC < 0 (down)     : 368, 15%
