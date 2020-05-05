@@ -62,6 +62,7 @@ DeSeq2 is an R package designed for differential gene expression based on the ne
 <sub><td>**Table 1.** Structure of the CSV file containing the counts for every CDS. Counts occupy the spaces that have been left blank.</td></sub>
 
 Secondly, another CSV file specifying sample type, the culture from which the sample was taken. The content of this file is depicted in **Table 2**.
+
 | Sample | Type |
 | ------------- | ------------- |
 | ERR2036629 | continuous |
