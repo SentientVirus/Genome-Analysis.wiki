@@ -38,7 +38,7 @@ Since paired-end data is being used, sorting is needed for the next step, so ```
 HTSeq takes the output of the previous step as an input and calculates the number of transcripts per CDS. It outputs a table with counts for each feature. After that, there are special counters for those reads that were not counted for any feature. The count alone, however, does not provide information about differential expression, but needs to be further analysed to get a clear representation of the differences between samples.
 https://htseq.readthedocs.io/en/release_0.11.1/count.html
 
-This is the code for the count, which takes the output from the BWA alignment as an input, as well as the GFF file obtained after annotation and subsequent removal of the FASTA genomic sequence.
+This is the code for the count, which takes the BAM output from the BWA alignment as an input, as well as the GFF file obtained after annotation and subsequent removal of the FASTA genomic sequence.
 
     htseq-count -f bam -r pos -s no -t CDS -i ID ERR2036629.bam prokka/lept.gff > ERR2036629.txt
 
