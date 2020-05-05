@@ -51,3 +51,12 @@ This is the code for the count, which takes the BAM output from the BWA alignmen
 The output text files were then loaded to Excel and saved in a single CSV file to be analysed in R.
 
 # DeSeq2
+
+DeSeq2 is an R package designed for differential gene expression based on the negative binomial distribution. The code used for this part was based on https://lashlock.github.io/compbio/R_presentation.html (cite properly). DeSeq2 requires two tables as an input: firstly, the aforementioned CSV containing the count of every CDS per sample, with the structure shown in Table 1.
+
+| CDS | ERR2036629 | ERR2036630 | ERR2036631 | ERR2036632 | ERR2036633 |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| CDS_1  | 
+| CDS_2  | 
+
+<font size= 10%>***Table 1.** Structure of the CSV file containing the counts for every CDS. Counts occupy the spaces that have been left blank.*</font>
