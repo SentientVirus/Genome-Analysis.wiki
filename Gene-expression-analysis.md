@@ -13,6 +13,7 @@ This code does the following:
 It takes as an input the forward (```ERR2036629_1.fastq.gz```) and reverse (```ERR2036629_2.fastq.gz```) strand reads and it generates as an output paired (```P1```, ```P2```) and unpaired (```S1```, ```S2```) trimmed reads. These resulting reads were the ones used in subsequent analyses.
 
 # Quality control
+
     fastqc 3_Christel_2017/RNA_raw/ERR20* fastqc/* -t 2
 
 # Alignment
@@ -34,8 +35,17 @@ Since paired-end data is being used, sorting is needed for the next step, so ```
 
 # Count
 
-HTSeq takes the output of the previous step as an input and calculates the number of transcripts per CDS.
+HTSeq takes the output of the previous step as an input and calculates the number of transcripts per CDS. It outputs a table with counts for each feature. After that, there are special counters for those reads that were not counted for any feature. The count alone, however, does not provide information about differential expression, but needs to be further analysed to get a clear representation of the differences between samples.
 https://htseq.readthedocs.io/en/release_0.11.1/count.html
 
-    htseq-count -f bam -r pos -s no -t CDS -i ID - prokka/lept.gff > ERR2036629.txt
+This is the code for the count, which takes the output from the BWA alignment as an input, as well as the GFF file obtained after annotation and subsequent removal of the FASTA genomic sequence.
+
+    htseq-count -f bam -r pos -s no -t CDS -i ID ERR2036629.bam prokka/lept.gff > ERR2036629.txt
+
+* ```-f``` specifies the file format of the alignment.
+* ```-r``` tells HTSeq how the alignment was sorted, ```pos``` means that it was sorted by position.
+* ```-s``` lets the user specify whether the alignment comes only from the forward strand or not.
+* ```-t``` is the feature type in the annotation file.
+* ```-i``` sets the id attribute in the annotation file.
+
 # DeSeq2
