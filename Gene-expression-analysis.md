@@ -52,7 +52,7 @@ Output text files were then loaded to Excel and saved in a single CSV file to be
 
 # DeSeq2
 
-DeSeq2 is an R package designed for differential gene expression based on the negative binomial distribution. The code used for this part was based on https://lashlock.github.io/compbio/R_presentation.html (cite properly). DeSeq2 requires two tables as an input: firstly, the aforementioned CSV containing the count of every CDS per sample, with the structure shown in **Table 1**.
+DeSeq2 is an R package designed for differential gene expression based on the negative binomial distribution. The code used for this part was based on https://lashlock.github.io/compbio/R_presentation.html (cite properly). DeSeq2 requires two tables as an input: firstly, the aforementioned CSV containing the count of every CDS per sample, with the structure shown in **Table 1**. This file is called ```data_CDS.csv```, since it contains the number of counts per CDS and sample.
 
 | CDS | ERR2036629 | ERR2036630 | ERR2036631 | ERR2036632 | ERR2036633 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -61,7 +61,7 @@ DeSeq2 is an R package designed for differential gene expression based on the ne
 
 <sub><td>**Table 1.** Structure of the CSV file containing the counts for every CDS. Counts occupy the spaces that have been left blank.</td></sub>
 
-Secondly, another CSV file specifying sample type, the culture from which the sample was taken. The content of this file is depicted in **Table 2**.
+Secondly, another CSV file specifying sample type (culture from which the sample was taken) was read. The content of this file is depicted in **Table 2**. This file is called ```metadata.csv```, since it contains sample metadata.
 
 | Sample | Type |
 | ------------- | ------------- |
@@ -72,3 +72,25 @@ Secondly, another CSV file specifying sample type, the culture from which the sa
 | ERR2036633 | continuous |
 
 <sub><td>**Table 2.** Table containing sample ID and sample type. *Continuous* indicates that the sample comes from a biorreactor culture containing Fe, whereas *mineral* refers to the bioleaching culture containing chalcopyrite.</td></sub>
+
+Both data and metadata files were loaded with the ```read.csv()``` function as it follows:
+
+    countData <- read.csv('data_CDS.csv', header = TRUE, sep = ";")
+
+In the case of metadata, the input file was ```metadata.csv``` and the output variable was called ```metaData```, but the rest was exactly the same.
+
+Then, by using data from both input files, a DESeq dataset (dds) was created using the following code:
+
+    dds <- DESeqDataSetFromMatrix(countData=countData, 
+                              colData=metaData, 
+                              design=~Type, tidy = TRUE)
+
+Differential expression results can be obtained from this by using ```results(dds)```. The output shows the number and percentage of genes that are more expressed (up) or less expressed (down) in mineral culture samples compared to the continuous culture ones.
+
+    out of 2491 with nonzero total read count
+adjusted p-value < 0.1
+LFC > 0 (up)       : 359, 14%
+LFC < 0 (down)     : 368, 15%
+outliers [1]       : 0, 0%
+low counts [2]     : 49, 2%
+(mean count < 3)
