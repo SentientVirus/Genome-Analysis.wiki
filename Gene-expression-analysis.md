@@ -96,3 +96,4 @@ Differential expression results can be obtained from this by using ```results(dd
     (mean count < 3)
 
 We can see that a total of 727 genes (29%) show differential expression between sample types, and for 49 genes (2%), the counts were too low. Out of these 727 genes, the ones for which the differential expression is more significant will be briefly discussed.
+
