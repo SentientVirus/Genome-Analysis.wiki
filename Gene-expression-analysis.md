@@ -52,7 +52,7 @@ The output text files were then loaded to Excel and saved in a single CSV file t
 
 # DeSeq2
 
-DeSeq2 is an R package designed for differential gene expression based on the negative binomial distribution. The code used for this part was based on https://lashlock.github.io/compbio/R_presentation.html (cite properly). DeSeq2 requires two tables as an input: firstly, the aforementioned CSV containing the count of every CDS per sample, with the structure shown in Table 1.
+DeSeq2 is an R package designed for differential gene expression based on the negative binomial distribution. The code used for this part was based on https://lashlock.github.io/compbio/R_presentation.html (cite properly). DeSeq2 requires two tables as an input: firstly, the aforementioned CSV containing the count of every CDS per sample, with the structure shown in **Table 1**.
 
 | CDS | ERR2036629 | ERR2036630 | ERR2036631 | ERR2036632 | ERR2036633 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -60,3 +60,14 @@ DeSeq2 is an R package designed for differential gene expression based on the ne
 | CDS_2  | 
 
 <sub><td>**Table 1.** Structure of the CSV file containing the counts for every CDS. Counts occupy the spaces that have been left blank.</td></sub>
+
+Secondly, another CSV file specifying sample type, the culture from which the sample was taken. The content of this file is depicted in **Table 2**.
+| Sample | Type |
+| ------------- | ------------- |
+| ERR2036629 | continuous |
+| ERR2036630 | continuous |
+| ERR2036631 | mineral |
+| ERR2036632 | mineral |
+| ERR2036633 | continuous |
+
+<sub><td>**Table 2.** Table containing sample ID and sample type. *Continuous* indicates that the sample comes from a biorreactor culture containing Fe, whereas *mineral* refers to the bioleaching culture containing chalcopyrite.</td></sub>
