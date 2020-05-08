@@ -106,3 +106,5 @@ Regarding general differences for both populations, **Figures 2 and 3** depict v
 
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/volcano_plot.png)
 <sub><td>**Figure 2.** Volcano plot showing the results for the bioleaching culture. Genes that are more expressed in this type of culture are in the right of the plot, whereas genes that are less expressed than in the continuous culture are in the left side of the plot. The y axis is based on the level of significance, where the most significant genes appear higher in the axis.</td></sub>
+
+![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/PCA.png)
