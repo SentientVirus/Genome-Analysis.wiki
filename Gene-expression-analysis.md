@@ -97,14 +97,14 @@ Differential expression results can be obtained from this by using ```results(dd
 
 We can see that a total of 727 genes (29%) show differential expression between sample types, and for 49 genes (2%), the counts were too low. Out of these 727 genes, the ones for which the differential expression is more significant will be briefly discussed.
 
-![CDS example](https://github.com/SentientVirus/Genome-Analysis/blob/master/dif_CDS.png)
+![CDS example](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/dif_CDS.png)
 <sub><td>**Figure 1.** Plot of gene expression for each condition for those genes with the most significant differences between culture types.</td></sub>
 
 From these example CDS, only the two last have a non-putative function asigned; CMHJGECF_00315 is flagellin and CMHJGECF_01746 is a heavy metal efflux pump. Flagellin is less expressed in the biorreactor culture and, according to Christel et al. (2017), flagellar motility is not relevant in a chemostat reactor, but its function in bioleaching cultures is not discussed. The expression of a heavy metal efflux pump, however, is expected in such a culture, where _Leptospirillum ferriphilum_<sup>T</sup> is exposed to high metal concentrations. The expression of metal resistance systems in _Leptospirillum ferriphilum_<sup>T</sup> when it is growing in a bioleaching culture have been reported in Christel et al. (2017). Since the aim of this work is not to draw conclusions about _Leptospirillum ferriphilum_<sup>T</sup> lifestyle, this will not be discussed in depth. However, it is important to note that, since the genome has been annotated, it is possible to check differences in expression for particular genes and draw relevant biological conclusions.
 
 Regarding general differences for both populations, **Figures 2 and 3** depict variations in gene expression. In **Figure 2**, we can see that genes which are more expressed in the bioleaching culture show higher levels of expression than those which are more expressed under biorreactor conditions. Moreover, those genes with a higher expression for the mineral culture are also more significant overall, thus appearing closer to the upper right corner in **Figure 2**.
 
-![](https://github.com/SentientVirus/Genome-Analysis/blob/master/volcano_plot.png)
+![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/volcano_plot.png)
 <sub><td>**Figure 2.** Volcano plot showing the results for the bioleaching culture. Genes that are more expressed in this type of culture are in the right of the plot, whereas genes that are less expressed than in the continuous culture are in the left side of the plot. The y axis is based on the level of significance, where the most significant genes appear higher in the axis.</td></sub>
 
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/PCA.png)
