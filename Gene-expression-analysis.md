@@ -102,6 +102,6 @@ We can see that a total of 727 genes (29%) show differential expression between 
 
 From these example CDS, only the two last have a non-putative function asigned; CMHJGECF_00315 is flagellin and CMHJGECF_01746 is a heavy metal efflux pump. Flagellin is less expressed in the biorreactor culture and, according to Christel et al. (2017), flagellar motility is not relevant in a chemostat reactor, but its function in bioleaching cultures is not discussed. The expression of a heavy metal efflux pump, however, is expected in such a culture, where _Leptospirillum ferriphilum_<sup>T</sup> is exposed to high metal concentrations. The expression of metal resistance systems in _Leptospirillum ferriphilum_<sup>T</sup> when it is growing in a bioleaching culture have been reported in Christel et al. (2017). Since the aim of this work is not to draw conclusions about _Leptospirillum ferriphilum_<sup>T</sup> lifestyle, this will not be discussed in depth. However, it is important to note that, since the genome has been annotated, it is possible to check differences in expression for particular genes and draw relevant biological conclusions.
 
-Regarding general differences for both populations, *Figures 2 and 3* depict variations in gene expression. In *Figure 2*, we can see that
+Regarding general differences for both populations, **Figures 2 and 3** depict variations in gene expression. In **Figure 2**, we can see that
 
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/volcano_plot.png)
