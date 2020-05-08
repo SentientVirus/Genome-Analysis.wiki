@@ -13,11 +13,13 @@ This code does the following:
 It takes as an input the forward (```ERR2036629_1.fastq.gz```) and reverse (```ERR2036629_2.fastq.gz```) strand reads and it generates as an output paired (```P1```, ```P2```) and unpaired (```S1```, ```S2```) trimmed reads. These resulting reads were the ones used in subsequent analyses.
 
 # Quality control
-FastQC was used to assess quality of trimmed transcripts. Therefore, the output of Trimmomatic was the input in this step. Since further analyses are based on RNA reads, it is important to make sure that reads have an adequate quality to be able to draw sound conclusions from these data. FastQC is designed to evaluate quality for high throughput sequence data, such as Illumina reads. It provides several quality metrics, for example, the adapter content, which should be very low after the Trimmomatic step.
+FastQC was used to assess quality of trimmed transcripts. Therefore, the output of Trimmomatic was part of the input in this step. Since further analyses are based on RNA reads, it is important to make sure that reads have an adequate quality to be able to draw sound conclusions from these data. FastQC is designed to evaluate quality for high throughput sequence data, such as Illumina reads. It provides several quality metrics, for example, the adapter content, which should be very low after the Trimmomatic step.
 
 The following code was used:
 
     fastqc 3_Christel_2017/RNA_raw/ERR20* fastqc/* -t 2
+* There are two inputs: the folder ```RNA_raw``` contains all the raw reads, whereas the folder ```fastqc```, which also works as the output folder, contains only trimmed paired-end reads, since these are the ones to be used in subsequent analyses.
+* ```-t``` sets the number of threads.
 
 # Alignment
 Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome obtained after running Prokka. BWA aligns low-divergent sequences to a reference genome. To do so, the first step is to index the database sequences in FASTA format. In this case, the database contains the reference genome, and hence the input is the assembly obtained after running Canu.
