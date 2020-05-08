@@ -16,6 +16,7 @@ It takes as an input the forward (```ERR2036629_1.fastq.gz```) and reverse (```E
 FastQC was used to assess quality of trimmed transcripts. Therefore, the output of Trimmomatic was the input in this step. Since further analyses are based on RNA reads, it is important to make sure that reads have an adequate quality to be able to draw sound conclusions from these data. FastQC is designed to evaluate quality for high throughput sequence data, such as Illumina reads. It provides several quality metrics, for example, the adapter content, which should be very low after the Trimmomatic step.
 
 The following code was used:
+
     fastqc 3_Christel_2017/RNA_raw/ERR20* fastqc/* -t 2
 
 # Alignment
