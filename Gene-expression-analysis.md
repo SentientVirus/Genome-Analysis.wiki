@@ -21,7 +21,7 @@ The following code was used:
 * There are two inputs: the folder ```RNA_raw``` contains all the raw reads, whereas the folder ```fastqc```, which also works as the output folder, contains only trimmed paired-end reads, since these are the ones to be used in subsequent analyses.
 * ```-t``` sets the number of threads.
 
-The output suggests that reads are low-quality, since they do not comply with all quality criteria. This was expected, considering that it was necessary to add the flag ```StopOnReadQuality``` when running Canu. For example, there were overrepresented sequences in all read files to some extent; in most of them, the results issued an error in FastQC, and the rest showed a warning. The following figures illustrate issues with read quality.
+The output suggests that reads are low-quality, since they do not comply with all quality criteria. This was expected, considering that it was necessary to add the flag ```StopOnReadQuality``` when running Canu. For example, there were overrepresented sequences in all read files to some extent; in most of them, the results issued an error in FastQC, and the rest showed a warning. Sequence length sections also raise a warning, since all sequences are not of the same length. The following figures illustrate issues with read quality.
 
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/quality_example.png)
 <sub><td>**Figure 1.** This image illustrates the per base sequence quality. The x axis represents the position in the read, and the y axis indicates quality. There is a noticeable drop in quality both at the beginning and at the end of the sequence.</td></sub>
@@ -42,6 +42,8 @@ Here, we can see that GC content deviates from the expected distribution. The ex
 <sub><td>**Figure 4.** This image represents the level of duplication. If duplicated sequences were removed, only around 4% would be kept.</td></sub>
 
 Levels of duplication are very high, and the percentage of sequences remaining after deduplication was around or below 20% for all reads, and in many cases, like in **Figure 4**, it was below 5%. A high level of duplication may indicate enrichment bias, for example, PCR overamplification. When a library is diverse enough, most sequences should be in the left quadrant of the graph, but, as we can see by looking at the blue line, most of them are in the opposite quadrant. The persistence of peaks in the right quadrant of the blue trace indicates that there are a large number of different highly duplicated sequences, which suggests either contamination or a very severe technical duplication.
+
+In general terms, problems with sequence quality should be considered when discussing to what extend results are trustworthy, but, since these reads are the only RNA data available from Christel et al. (2017), they will be used in the following analyses.
 
 # Alignment
 Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome obtained after running Prokka. BWA aligns low-divergent sequences to a reference genome. To do so, the first step is to index the database sequences in FASTA format. In this case, the database contains the reference genome, and hence the input is the assembly obtained after running Canu.
