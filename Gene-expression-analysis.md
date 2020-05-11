@@ -38,8 +38,10 @@ Per base sequence quality is reduced at the beginning and at the end of the sequ
 
 Here, we can see that GC content deviates from the expected distribution. The experimental distribution is slightly shifted towards the end of the read, which may indicate some systematic bias. Data distribution also shows an anomalous distribution, which may be due to contamination or other sources of bias.
 
-![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/GC_content.png)
+![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/duplicated_sequences.png)
 <sub><td>**Figure 4.** This image represents the level of duplication. If duplicated sequences were removed, only around 4% would be kept.</td></sub>
+
+Levels of duplication are very high, and the percentage of sequences remaining after deduplication was around or below 20% for all reads, and in many cases, like in **Figure 4**, it was below 5%. A high level of duplication may indicate enrichment bias, for example, PCR overamplification. When a library is diverse enough, most sequences should be in the left quadrant of the graph, but, as we can see by looking at the blue line, most of them are in the opposite quadrant. The persistence of peaks in the right quadrant of the blue trace indicates that there are a large number of different highly duplicated sequences, which suggests either contamination or a very severe technical duplication.
 
 # Alignment
 Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome obtained after running Prokka. BWA aligns low-divergent sequences to a reference genome. To do so, the first step is to index the database sequences in FASTA format. In this case, the database contains the reference genome, and hence the input is the assembly obtained after running Canu.
