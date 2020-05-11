@@ -26,7 +26,7 @@ The output suggests that reads are low-quality, since they do not comply with al
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/quality_example.png)
 <sub><td>**Figure 1.** This image illustrates the per base sequence quality. The x axis represents the position in the read, and the y axis indicates quality. There is a noticeable drop in quality both at the beginning and at the end of the sequence.</td></sub>
 
-Even though per base sequence quality is considered to be good, it is reduced at the beginning and at the end of the sequence. The decrease in quality towards the end is common in Illumina sequence, and it is not very high. In the case of the lower quality at the beginning of the read, it only affects the first position.
+Per base sequence quality is reduced at the beginning and at the end of the sequence. The decrease in quality towards the end is common in Illumina sequence, and it is not very high. In the case of the lower quality at the beginning of the read, it only affects the first position. Therefore, we can conclude that the results for this quality measure are acceptable.
 
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/per_base_content.png)
 <sub><td>**Figure 2.** This image illustrate per base content. The x axis represents the position in the read and the y axis indicates the percentage of each nucleotide.</td></sub>
@@ -36,7 +36,7 @@ Even though per base sequence quality is considered to be good, it is reduced at
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/GC_content.png)
 <sub><td>**Figure 3.** This image illustrate per base GC content.</td></sub>
 
-Here, we can see that GC content deviates from the expected distribution.
+Here, we can see that GC content deviates from the expected distribution. The experimental distribution is slightly shifted towards the end of the read, which may indicate some systematic bias. Data distribution also shows an anomalous distribution, which may be due to contamination or other kinds of bias.
 
 # Alignment
 Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome obtained after running Prokka. BWA aligns low-divergent sequences to a reference genome. To do so, the first step is to index the database sequences in FASTA format. In this case, the database contains the reference genome, and hence the input is the assembly obtained after running Canu.
