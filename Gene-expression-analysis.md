@@ -24,11 +24,19 @@ The following code was used:
 The output suggests that reads are low-quality, since they do not comply with all quality criteria. This was expected, considering that it was necessary to add the flag ```StopOnReadQuality``` when running Canu. For example, there were overrepresented sequences in all read files. The following figures illustrate issues with read quality.
 
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/quality_example.png)
-<sub><td>**Figure 1.** This image illustrate the per base sequence quality. There is a noticeable drop in quality both at the beginning and at the end of the sequence.</td></sub>
+<sub><td>**Figure 1.** This image illustrates the per base sequence quality. There is a noticeable drop in quality both at the beginning and at the end of the sequence.</td></sub>
 
-Even though per base sequence quality is considered to be good, it is reduced at the beginning and at the end of the sequence. The decrease in quality towards the end is common in Illumina sequence, and it is not very high. In the case of the lower quality at the beginning of the read, it only affects 
+Even though per base sequence quality is considered to be good, it is reduced at the beginning and at the end of the sequence. The decrease in quality towards the end is common in Illumina sequence, and it is not very high. In the case of the lower quality at the beginning of the read, it only affects the first position.
 
+![](plots/per_base_content.png)
+<sub><td>**Figure 2.** This image illustrate per base content.</td></sub>
 
+**Figure 2** reflects some issues with nucleotide content. It varies throughout the read, but the line that represents every nucleotide should be more or less flat. The first position shows more variation than the others, which supports the quality results that are represented in **Figure 1**.
+
+![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/GC_content.png)
+<sub><td>**Figure 3.** This image illustrate per base GC content.</td></sub>
+
+Here, we can see that GC content deviates from the expected distribution.
 
 # Alignment
 Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome obtained after running Prokka. BWA aligns low-divergent sequences to a reference genome. To do so, the first step is to index the database sequences in FASTA format. In this case, the database contains the reference genome, and hence the input is the assembly obtained after running Canu.
