@@ -21,6 +21,13 @@ The following code was used:
 * There are two inputs: the folder ```RNA_raw``` contains all the raw reads, whereas the folder ```fastqc```, which also works as the output folder, contains only trimmed paired-end reads, since these are the ones to be used in subsequent analyses.
 * ```-t``` sets the number of threads.
 
+The output suggests that reads are low-quality, since they do not comply with all quality criteria. This was expected, considering that it was necessary to add the flag ```StopOnReadQuality``` when running Canu. For example, there were overrepresented sequences in all read files. The following figures illustrate issues with read quality.
+
+![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/quality_example.png)
+<sub><td>**Figure 1.** This image illustrate the per base sequence quality. There is a noticeable drop in quality both at the beginning and at the end of the sequence.</td></sub>
+
+Even though per base sequence quality is considered to be good, it is reduced at the beginning and at the end of the sequence. The decrease in quality towards the end is common in Illumina sequence, and it is not very high; however, there are some issues with quality at the beggining of the read.
+
 # Alignment
 Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome obtained after running Prokka. BWA aligns low-divergent sequences to a reference genome. To do so, the first step is to index the database sequences in FASTA format. In this case, the database contains the reference genome, and hence the input is the assembly obtained after running Canu.
 
