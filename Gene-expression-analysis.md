@@ -28,7 +28,7 @@ The output suggests that reads are low-quality, since they do not comply with al
 
 Even though per base sequence quality is considered to be good, it is reduced at the beginning and at the end of the sequence. The decrease in quality towards the end is common in Illumina sequence, and it is not very high. In the case of the lower quality at the beginning of the read, it only affects the first position.
 
-![](plots/per_base_content.png)
+![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/per_base_content.png)
 <sub><td>**Figure 2.** This image illustrate per base content.</td></sub>
 
 **Figure 2** reflects some issues with nucleotide content. It varies throughout the read, but the line that represents every nucleotide should be more or less flat. The first position shows more variation than the others, which supports the quality results that are represented in **Figure 1**.
