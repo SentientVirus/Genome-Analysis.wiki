@@ -34,9 +34,9 @@ Per base sequence quality is reduced at the beginning and at the end of the sequ
 **Figure 2** reflects some issues with nucleotide content. It varies throughout the read, but the line that represents every nucleotide should be more or less flat. The first position shows more variation than the others, which supports the quality results that are represented in **Figure 1**.
 
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/GC_content.png)
-<sub><td>**Figure 3.** This image illustrate per base GC content.</td></sub>
+<sub><td>**Figure 3.** This image illustrate per base GC content. The x axis shows the position in the read and the y axis indicates GC content.</td></sub>
 
-Here, we can see that GC content deviates from the expected distribution. The experimental distribution is slightly shifted towards the end of the read, which may indicate some systematic bias. Data distribution also shows an anomalous distribution, which may be due to contamination or other kinds of bias.
+Here, we can see that GC content deviates from the expected distribution. The experimental distribution is slightly shifted towards the end of the read, which may indicate some systematic bias. Data distribution also shows an anomalous distribution, which may be due to contamination or other sources of bias.
 
 # Alignment
 Using BWA (Burrows-Wheeler Aligner), reads were aligned to the annotated genome obtained after running Prokka. BWA aligns low-divergent sequences to a reference genome. To do so, the first step is to index the database sequences in FASTA format. In this case, the database contains the reference genome, and hence the input is the assembly obtained after running Canu.
