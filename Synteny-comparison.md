@@ -15,3 +15,4 @@ Because ACT was run in the local computer, no batch job was submitted. The only 
 As previously mentioned, running ACT did not require any code. It was run locally and the output graph was saved to a file. This output file is **Figure 1**.
 
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/act.svg)
+<sub><td>**Figure 1.** Synteny comparison between _Leptospirillum ferriphilum_<sup>T</sup> and a different strain from the same species. _Leptospirillum ferriphilum_<sup>T</sup> is represented by the sequence above, whereas the other strain is below it in the graph.</td></sub>
