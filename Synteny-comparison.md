@@ -13,3 +13,5 @@ Because ACT was run in the local computer, no batch job was submitted. The only 
 * The second line of the code queries a different sequence against the database. In this case, since both sequences were closely related, Megablast was used. The output is a file in ```.crunch``` format, which is one of the three inputs needed in ACT.
 
 As previously mentioned, running ACT did not require any code. It was run locally and the output graph was saved to a file. This output file is **Figure 1**.
+
+![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/act.svg)
