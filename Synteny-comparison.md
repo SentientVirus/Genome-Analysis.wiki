@@ -16,3 +16,5 @@ As previously mentioned, running ACT did not require any code. It was run locall
 
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/act.svg)
 <sub><td>**Figure 1.** Synteny comparison between _Leptospirillum ferriphilum_<sup>T</sup> and a different strain from the same species. _Leptospirillum ferriphilum_<sup>T</sup> is represented by the sequence above, whereas the other strain is below it in the graph.</td></sub>
+
+There are important similarities, as expected, since these organisms are very closely related. However, even though genes follow a similar order as well, if we consider bigger portions of the genome, the order has been inverted.
