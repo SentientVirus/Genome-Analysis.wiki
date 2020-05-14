@@ -5,3 +5,9 @@ Because ACT was run in the local computer, no batch job was submitted. The only 
     makeblastdb -in ../Genome-Analysis/input_files/lept_sequence.fasta -dbtype nucl
 
     blastn -query ../Genome-Analysis/input_files/sequence.fasta -db ../Genome-Analysis/input_files/lept_sequence.fasta -evalue 1 -task megablast -outfmt 6 > lept1_lept2.crunch
+
+* The first line of code creates a database from a genome. In this case, the input genome was the FASTA sequence from _Leptospirillum ferriphilum_<sup>T</sup>.
+* ```-in``` specifies the input file to create the database.
+* ```-dbtype``` sets the type of sequence (in this case, nucleotides).
+
+* The second line of the code queries a different sequence against the database. In this case, since both sequences were closely related, Megablast was used. The output is a file in ```.crunch``` format, which is one of the three inputs needed in ACT.
