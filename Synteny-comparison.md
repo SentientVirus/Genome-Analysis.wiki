@@ -15,6 +15,6 @@ Because ACT was run in the local computer, no batch job was submitted. The only 
 As previously mentioned, running ACT did not require any code. It was run locally and the output graph was saved to a file. This output file is **Figure 1**.
 
 ![](https://github.com/SentientVirus/Genome-Analysis/blob/master/plots/act.svg)
-<sub><td>**Figure 1.** Synteny comparison between _Leptospirillum ferriphilum_<sup>T</sup> and a different strain from the same species. _Leptospirillum ferriphilum_<sup>T</sup> is represented by the sequence above, whereas the other strain is below it in the graph.</td></sub>
+<sub><td>**Figure 1.** Synteny comparison between _Leptospirillum ferriphilum_<sup>T</sup> and the strain ML-04 from the same species. _Leptospirillum ferriphilum_<sup>T</sup> is represented by the sequence above, whereas the other strain is below it in the graph.</td></sub>
 
-There are important similarities, as expected, since these organisms are very closely related. However, even though genes follow a similar order as well, if we consider bigger portions of the genome, the order has been inverted.
+There are important similarities, as expected, since these organisms are very closely related. There are three blocks of the genome in _Leptospirillum ferriphilum_<sup>T</sup> where the order in swapped compared to the strain ML-04, but within these blocks, genes follow the same order. Even in regions where homology is lower, marked in red in **Figure 1**, the percentage of identity is between 75-90%. The most noticeable difference is 
