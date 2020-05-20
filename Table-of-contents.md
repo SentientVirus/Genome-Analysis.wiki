@@ -1,6 +1,5 @@
 Welcome to the Genome-Analysis wiki!
 
-Here you have a shortcut to every section in this wiki.
 <table><tr><td><b>Table of contents</b></td></tr>
 
 <tr><td><a href="Project plan">Project plan</a></td></tr>
