@@ -1,4 +1,4 @@
-Welcome to the Genome-Analysis wiki!
+Welcome to the project wiki!
 
 <table><tr><td><b>Table of contents</b></td></tr>
 
