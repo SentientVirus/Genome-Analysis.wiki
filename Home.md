@@ -10,4 +10,4 @@ Welcome to the Genome-Analysis wiki!
 
 <a href="4. Synteny comparison">4. Synteny comparison</a>
 
-<a href="5. Identification of ">5. Synteny comparison</a>
+<a href="5. Identification of promoters and other motifs">5. Identification of promoters and other motifs</a>
