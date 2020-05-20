@@ -14,4 +14,6 @@ Once that the genome assembly step has been completed, it is important to do fun
 
 Based on the longest contig, Prokka found a total of 2545 CDS and 2600 genes, which is similar to the estimation made by Quast during quality assessment, which calculated 2612 genes. Prokka also identified 111 signal peptides, 48 tRNA genes and 6 rRNA genes. These numbers are relatively close to the ones obtained by Christel et al. (2017), where the total number of genes was 2541, 2486 of which are protein coding. The total number of hypothetical proteins was 354 in the output genome, which is below the value for the reference, probably because the reference annotation is from a very close organism (a different strain of the same species). However, the correctness of functional annotation for these proteins that would otherwise be labelled as hypothetical depends on the reliability of the reference annotation from _Leptospirillum ferriphilum_ ML-04.
 
-#eggNOG-mapper
+# eggNOG-mapper
+
+After running annotation in Prokka, the .ffn output file of this initial annotation was used as an input for eggNOG-mapper in order to confirm the correctness of Prokka protein assignments. 
