@@ -1,13 +1,14 @@
 Welcome to the Genome-Analysis wiki!
+<table><tr><th>Index</th></tr>
 
-<a href="Project plan">Project plan</a>
+<tr><td><a href="Project plan">Project plan</a></td></tr>
 
-<a href="1. Genome assembly">1. Genome assembly</a>
+<tr><td><a href="1. Genome assembly">1. Genome assembly</a></td></tr>
 
-<a href="2. Annotation">2. Annotation</a>
+<tr><td><a href="2. Annotation">2. Annotation</a></td></tr>
 
-<a href="3. Differential expression analysis">3. Differential expression analysis</a>
+<tr><td><a href="3. Differential expression analysis">3. Differential expression analysis</a></td></tr>
 
-<a href="4. Synteny comparison">4. Synteny comparison</a>
+<tr><td><a href="4. Synteny comparison">4. Synteny comparison</a></td></tr>
 
-<a href="5. Identification of promoters and other motifs">5. Identification of promoters and other motifs</a>
+<tr><td><a href="5. Identification of promoters and other motifs">5. Identification of promoters and other motifs</a></td></tr></table>
