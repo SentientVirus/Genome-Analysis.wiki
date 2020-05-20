@@ -1,5 +1,5 @@
 Welcome to the Genome-Analysis wiki!
-<table><tr><th>Index</th></tr>
+<table><tr><td><b>Index</b></td></tr>
 
 <tr><td><a href="Project plan">Project plan</a></td></tr>
 
