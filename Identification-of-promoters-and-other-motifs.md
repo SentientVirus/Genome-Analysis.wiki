@@ -1,0 +1,3 @@
+BPROM was the software of choice to study promoters. Some databases did not include the genus Leptospirillum, and some other software options required to look for specific motifs. BPROM is a tool designed to predict bacterial promoters. However, it is important to note that it is best used in regions immediately upstream from ORF start and, in this case, it was run on a bacterial genome as a whole. BPROM recognises only bacterial sigma70 promoters, which are present in Leptospirillum ferriphilum, and its accuracy is around 80%.
+
+RSAT was used to look for other sequence motifs.
