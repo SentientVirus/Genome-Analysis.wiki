@@ -7,7 +7,7 @@ Welcome to the Genome-Analysis wiki!
 
 <tr><td><a href="2. Annotation">2. Annotation</a></td></tr>
 
-<tr><td><a href="3. Differential expression analysis">3. Differential expression analysis</a></td></tr>
+<tr><td><a href="3. Gene expression analysis">3. Gene expression analysis</a></td></tr>
 
 <tr><td><a href="4. Synteny comparison">4. Synteny comparison</a></td></tr>
 
