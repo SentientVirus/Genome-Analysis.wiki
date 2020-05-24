@@ -12,4 +12,4 @@
 
 <a href="5. Identification of promoters and other motifs">5. Identification of promoters and other motifs</a>
 
-<a href="6. Phylogenetic tree">6. Phylogenetic tree</a></table>
+<a href="6. Phylogenetic tree">6. Phylogenetic tree</a>
