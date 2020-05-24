@@ -11,4 +11,6 @@ Welcome to the Genome-Analysis wiki!
 
 <tr><td><a href="4. Synteny comparison">4. Synteny comparison</a></td></tr>
 
-<tr><td><a href="5. Identification of promoters and other motifs">5. Identification of promoters and other motifs</a></td></tr></table>
+<tr><td><a href="5. Phylogenetic tree">5. Phylogenetic tree</a></td></tr></table>
+
+<tr><td><a href="6. Identification of promoters and other motifs">6. Identification of promoters and other motifs</a></td></tr></table>
