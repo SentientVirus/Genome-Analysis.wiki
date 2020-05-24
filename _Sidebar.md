@@ -10,4 +10,6 @@
 
 <a href="4. Synteny comparison">4. Synteny comparison</a>
 
-<a href="5. Identification of promoters and other motifs">5. Identification of promoters and other motifs</a>
+<a href="5. Phylogenetic tree">5. Phylogenetic tree</a>
+
+<a href="6. Identification of promoters and other motifs">6. Identification of promoters and other motifs</a>
