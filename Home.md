@@ -7,10 +7,12 @@ Welcome to the Genome-Analysis wiki!
 
 <tr><td><a href="2. Annotation">2. Annotation</a></td></tr>
 
-<tr><td><a href="3. Gene expression analysis">3. Gene expression analysis</a></td></tr>
+<tr><td><a href="3. Reads preprocessing">3. Reads preprocessing</a></td></tr>
 
-<tr><td><a href="4. Synteny comparison">4. Synteny comparison</a></td></tr>
+<tr><td><a href="4. Gene expression analysis">4. Gene expression analysis</a></td></tr>
 
-<tr><td><a href="5. Identification of promoters and terminators">5. Identification of promoters and terminators</a></td></tr>
+<tr><td><a href="5. Synteny comparison">5. Synteny comparison</a></td></tr>
 
-<tr><td><a href="6. Phylogenetic tree">6. Phylogenetic tree</a></td></tr></table>
+<tr><td><a href="6. Identification of promoters and terminators">6. Identification of promoters and terminators</a></td></tr>
+
+<tr><td><a href="7. Phylogenetic tree">7. Phylogenetic tree</a></td></tr></table>
