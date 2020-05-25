@@ -6,10 +6,12 @@
 
 <a href="2. Annotation">2. Annotation</a>
 
-<a href="3. Gene expression analysis">3. Gene expression analysis</a>
+<a href="3. Reads preprocessing">3. Reads preprocessing</a>
 
-<a href="4. Synteny comparison">4. Synteny comparison</a>
+<a href="4. Gene expression analysis">4. 4. Gene expression analysis</a>
 
-<a href="5. Identification of promoters and terminators">5. Identification of promoters and terminators</a>
+<a href="5. Synteny comparison">5. Synteny comparison</a>
 
-<a href="6. Phylogenetic tree">6. Phylogenetic tree</a>
+<a href="6. Identification of promoters and terminators">6. Identification of promoters and terminators</a>
+
+<a href="7. Phylogenetic tree">7. Phylogenetic tree</a>
