@@ -8,7 +8,7 @@
 
 <a href="3. Reads preprocessing">3. Reads preprocessing</a>
 
-<a href="4. Gene expression analysis">4. 4. Gene expression analysis</a>
+<a href="4. Gene expression analysis">4. Gene expression analysis</a>
 
 <a href="5. Synteny comparison">5. Synteny comparison</a>
 
