@@ -8,9 +8,15 @@
 
 - <a href="2. Annotation">2. Annotation</a>
 
+  - <a href="2. Annotation#q-a-2">Q & A</a>
+
 - <a href="3. Reads preprocessing">3. Reads preprocessing</a>
 
+  - <a href="3. Reads preprocessing#q-a-3">Q & A</a>
+
 - <a href="4. Gene expression analysis">4. Gene expression analysis</a>
+
+  - <a href="4. Gene expression analysis#q-a-4">Q & A</a>
 
 - <a href="5. Synteny comparison">5. Synteny comparison</a>
 
