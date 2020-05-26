@@ -7,6 +7,8 @@ In order to complete these analyses, it is necessary to perform genome assembly.
 * For the differential expression analysis, there is a preproccessing step with Trimmomatic where the input are raw RNA reads and the output are trimmed paired and unpaired reads. After that, the input for BWA are both the trimmed RNA reads and the genome assembly, and the output is the alignment of both.
 * Lastly, the inputs for Htseq are two different RNA-genome alignments for bacteria growing in two different types of cultures and the output is the differential gene expression between the two.
 
+#Planning
+
 The project started at 24/3 and should be completed at 20/5. That means that there are 8 weeks to complete the project. Ideally, the basic steps of the project described above should be completed by the beginning of may, so that the rest of the time can be used to include further analyses. Important deadlines are included below:
 * 30/3 - Project planning
 * 17/4 - Genome assembly and annotation
@@ -14,10 +16,7 @@ The project started at 24/3 and should be completed at 20/5. That means that the
 * 8/5 - RNA mapping  
 If additional analyses are carried out, they should be done no later than the deadline for RNA mapping.
 
-**What types of data will you be handling? How much space do you need in order to**
-**store the data? (You might not know that in advance, but pay attention to this as you**
-**work and manage your available space!)**
-**How will you organize your data? (see “Project Organization”)**
+# Data management
 
 DNA and RNAseq data will be used, as well as text data for annotation. Metadata generated after every analysis will be kept as well in spreadsheet format, with one sample per row and one variable per column. Data and metadata will also be saved in plain text files when it is possible to do so. Data and code will be separated: code and some small datafiles will be uploaded to GitHub, whereas big data files will be kept apart and compressed. Code files will start by a number that indicates the logical order in which analyses were run. Data files will be, in turn, divided into several folders, one for data which served as inputs and another for outputs. These folders will contain subfolders specifying the software that used or outputted those files. Figures and plots will be saved into a separated folder as well to facilitate access to them.
 
