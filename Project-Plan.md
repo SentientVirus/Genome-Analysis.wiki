@@ -7,7 +7,7 @@ In order to complete these analyses, it is necessary to perform genome assembly.
 * For the differential expression analysis, there is a preproccessing step with Trimmomatic where the input are raw RNA reads and the output are trimmed paired and unpaired reads. After that, the input for BWA are both the trimmed RNA reads and the genome assembly, and the output is the alignment of both.
 * Lastly, the inputs for Htseq are two different RNA-genome alignments for bacteria growing in two different types of cultures and the output is the differential gene expression between the two.
 
-#Planning
+# Time planning
 
 The project started at 24/3 and should be completed at 20/5. That means that there are 8 weeks to complete the project. Ideally, the basic steps of the project described above should be completed by the beginning of may, so that the rest of the time can be used to include further analyses. Important deadlines are included below:
 * 30/3 - Project planning
