@@ -4,7 +4,7 @@
 
 - <a href="1. Genome assembly">1. Genome assembly</a>
 
-  - <a href="Q & A 1">Q & A</a>
+  - <a href="1. Genome assembly#q-a-1">Q & A</a>
 
 - <a href="2. Annotation">2. Annotation</a>
 
