@@ -8,7 +8,7 @@ What to do when there are changes both in the remote and local repository:
 To delete files from commit:  
 `git reset --soft HEAD~1`
 
-To remove them from add:  
+To remove them from add (unstage):  
 `git reset HEAD <file>`
 
 Remove last changes to your file(s):  
