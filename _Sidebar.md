@@ -23,3 +23,5 @@
 - <a href="6. Identification of promoters and terminators">6. Identification of promoters and terminators</a>
 
 - <a href="7. Phylogenetic tree">7. Phylogenetic tree</a>
+
+- <a href="Useful GitHub commands">Useful GitHub commands</a>
