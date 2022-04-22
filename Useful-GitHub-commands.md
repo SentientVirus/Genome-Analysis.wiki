@@ -14,5 +14,8 @@ To remove them from add (unstage):
 Remove last changes to your file(s):  
 `git stash`
 
+Stage removal of file:
+`git rm <file>`
+
 If git refuses to merge unrelated histories, use:  
 `git merge --allow-unrelated-histories`
