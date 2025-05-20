@@ -6,7 +6,7 @@
 
   - <a href="1. Genome assembly#q-a-1">Q & A</a>
 
-- <a href="2. Annotation">2. Annotation</a>
+- <a href="2. Annotation">0. Annotation</a>
 
   - <a href="2. Annotation#q-a-2">Q & A</a>
 
