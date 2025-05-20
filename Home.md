@@ -5,7 +5,7 @@ Welcome to the Genome-Analysis wiki!
 
 <tr><td><a href="1. Genome assembly">1. Genome assembly</a></td></tr>
 
-<tr><td><a href="2. Annotation">2. Annotation</a></td></tr>
+<tr><td><a href="0. Annotation">2. Annotation</a></td></tr>
 
 <tr><td><a href="3. Reads preprocessing">3. Reads preprocessing</a></td></tr>
 
